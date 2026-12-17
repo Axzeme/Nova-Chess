@@ -1,0 +1,16 @@
+[
+ {"fen": "8/8/8/3k3q/8/8/8/R3K3 w - - 0 1", "kind": "tactic", "note": "rook skewer: Ra5+ then Rxh5"},
+ {"fen": "r3k3/8/8/8/3K3Q/8/8/8 b - - 0 1", "kind": "tactic", "note": "rook skewer: Ra4+ then Rxh4"},
+ {"fen": "4k3/1p6/2n5/1B6/3P4/8/8/4K3 w - - 0 1", "kind": "tactic", "note": "pin: d5 wins the pinned knight"},
+ {"fen": "r3k3/5ppp/8/1N6/8/8/5PPP/4K3 w - - 0 1", "kind": "tactic", "note": "knight fork Nc7+"},
+ {"fen": "4k3/pp3ppp/8/2n1n3/8/3P4/PPP2PPP/3QK3 w - - 0 1", "kind": "tactic", "note": "pawn fork d4"},
+ {"fen": "4k3/2p5/3q4/8/4N3/8/8/4R1K1 w - - 0 1", "kind": "tactic", "note": "discovered check Nxd6+"},
+ {"fen": "6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1", "kind": "mate", "note": "back rank Ra8#"},
+ {"fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1", "kind": "mate", "note": "smothered Nf7#"},
+ {"fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4", "kind": "mate", "note": "Scholar's mate Qxf7#"},
+ {"fen": "rnbqkbnr/pppppppp/8/8/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2", "kind": "mate", "note": "fool's mate Qh4#"},
+ {"fen": "5rk1/5ppp/8/8/8/8/1Q3PPP/1R4K1 w - - 0 1", "kind": "tactic", "note": "back rank queen sac idea"},
+ {"fen": "2r3k1/5ppp/8/8/8/8/2B2PPP/2R3K1 w - - 0 1", "kind": "tactic", "note": "pin/xray on c-file"},
+ {"fen": "r4rk1/ppp2ppp/8/3q4/8/2N5/PPP2PPP/R2Q1RK1 w - - 0 1", "kind": "tactic", "note": "knight fork Nb5/Nxd5-type"},
+ {"fen": "3r2k1/5ppp/8/8/8/8/3B1PPP/3R2K1 w - - 0 1", "kind": "tactic", "note": "x-ray"}
+]

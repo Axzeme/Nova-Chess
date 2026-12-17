@@ -1,0 +1,15 @@
+{"fen":"2k5/1bpp1pp1/8/p1b2P2/5R2/1P3N2/2N1PP2/3Q1K1r w - - 3 27","kind":"tactic","mate":null,"cp":471,"second":-174,"pv":["f3g1","c5e7","c2e3","e7f6","b3b4","f6c3","b4a5"],"depth":12,"ply":52}
+{"fen":"1k6/1pp5/2r5/R7/p2P4/2PK4/P1P2P1r/4R3 w - - 4 35","kind":"mate","mate":1,"cp":null,"second":430,"pv":["e1e8"],"depth":12,"ply":68}
+{"fen":"2r1k3/Q2p1pp1/p3p3/1P1bP3/1P3P2/6pr/8/RN1R2K1 w - - 0 27","kind":"tactic","mate":null,"cp":524,"second":100,"pv":["d1d5","e6d5","b1d2","c8c2","d2f3","g3g2","f3h2"],"depth":12,"ply":52}
+{"fen":"1Q6/4b2k/4p3/3p4/1P3R2/3K1P1p/R5r1/7q w - - 4 49","kind":"tactic","mate":null,"cp":544,"second":5,"pv":["a2g2","h1f1","g2e2","e7f6","f4f6","f1b1","e2c2"],"depth":12,"ply":96}
+{"fen":"1Q6/4b2k/4p3/3p4/1P3R2/3K1P1p/6q1/8 w - - 0 50","kind":"tactic","mate":null,"cp":809,"second":8,"pv":["f4f7","g2g7","f7g7","h7g7","b8g3","g7f7","g3h3"],"depth":12,"ply":98}
+{"fen":"8/4Q3/4p2k/3p4/1P3R1K/5P2/6qp/8 w - - 0 57","kind":"tactic","mate":null,"cp":713,"second":65,"pv":["f4f6","g2g6","f6g6","h6g6","e7e6","g6h7","e6f5"],"depth":12,"ply":112}
+{"fen":"3r2k1/2p1p3/8/p1n3r1/2P5/1P5P/P1N2K1P/R4R2 b - - 1 29","kind":"tactic","mate":null,"cp":406,"second":-22,"pv":["d8d2","f2e3","d2c2","f1g1","c2c3","e3e2","g5g7"],"depth":12,"ply":57}
+{"fen":"5nrr/pp3p2/b2kp2b/q2n3P/3P1P2/1PN3P1/P2QN3/R3K2R w KQ - 0 22","kind":"tactic","mate":null,"cp":592,"second":-507,"pv":["c3e4","d6e7","d2a5","h6f4","e2f4","f7f5","f4d5"],"depth":12,"ply":42}
+{"fen":"1n2r1k1/5pp1/3b2q1/BNpPn3/P3p2p/4P3/3PBPbP/1R1QK1R1 w - - 2 21","kind":"tactic","mate":null,"cp":429,"second":43,"pv":["b5d6","h4h3","d6e8","b8d7","d1c2","e5d3","e1d1"],"depth":12,"ply":40}
+{"fen":"8/2P2k2/8/4Q3/6p1/8/6Kp/2r5 b - - 5 66","kind":"tactic","mate":null,"cp":809,"second":-276,"pv":["h2h1q","g2g3","h1h3","g3f4","h3h2","f4f5","h2h5"],"depth":12,"ply":131}
+{"fen":"r2qk3/pp3p1p/2ppPn2/8/B1P2QrK/2N3N1/PP5P/4R2R w q - 1 22","kind":"tactic","mate":null,"cp":515,"second":-367,"pv":["f4g4","f6g4","h4g4","f7e6","g4h3","d8g5","a4d1"],"depth":12,"ply":42}
+{"fen":"5r2/QP2r1k1/4Pp2/4n1p1/8/8/6K1/8 b - - 2 46","kind":"tactic","mate":null,"cp":518,"second":18,"pv":["e5c6","a7c5","e7e6","c5b6","f8e8","b6c7","g7g6"],"depth":12,"ply":91}
+{"fen":"5r2/QP1r2k1/5p2/6p1/8/5K2/8/8 b - - 1 48","kind":"tactic","mate":null,"cp":414,"second":-49,"pv":["f8f7","f3g4","d7b7","a7d4","b7b1","d4e3","b1b4"],"depth":12,"ply":95}
+{"fen":"2r5/6k1/1p2qp2/p2p1np1/Pn1PP3/1PNQ2P1/1KN2P1r/4RR2 w - - 1 33","kind":"tactic","mate":null,"cp":384,"second":-196,"pv":["c2b4","a5b4","c3d5","e6d6","b2b1","d6e6","e1c1"],"depth":12,"ply":64}
+{"fen":"5k2/1p3p2/1q5r/7B/3N3R/1P2PQP1/5P2/r4K2 w - - 2 33","kind":"tactic","mate":null,"cp":692,"second":119,"pv":["f1g2","h6f6","f3e4","a1a2","h5f3","f6h6","e4f4"],"depth":12,"ply":64}
